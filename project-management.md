@@ -16,3 +16,8 @@
 * Bee caricatures of us
 * The Sun
 * Outdoors BG // very, very simple grass
+
+## Sound Assets Needed:
+
+* Buzz
+* Select
