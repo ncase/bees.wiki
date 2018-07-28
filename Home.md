@@ -1,1 +1,1 @@
-Welcome to the bees wiki!
+Add yourself! [[collaborators]]
