@@ -7,4 +7,12 @@ what needs to be done?
 - sound
 - writing
 
+Art Assets Needed:
 
+* Bee
+* Beehive BG
+* Tree(s) // for hive locations
+* Hive
+* Bee caricatures of us
+* The Sun
+* Outdoors BG // very, very simple grass
