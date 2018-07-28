@@ -1,1 +1,1 @@
-* https://hiddenfolks.com/
+* https://hiddenfolks.com/ - game with cute aesthetic and hand-made voiced sound effects.
