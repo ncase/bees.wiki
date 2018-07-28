@@ -19,5 +19,7 @@
 
 ## Sound Assets Needed:
 
-* Buzz
-* Select
+- Buzz
+- Select
+- Bee launch
+- Triumph 
