@@ -2,7 +2,7 @@ what needs to be done?
 
 - code
   - webpage itself
-  - interaction'
+  - interaction
 - art
 - sound
 - writing
