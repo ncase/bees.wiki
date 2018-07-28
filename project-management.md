@@ -1,4 +1,4 @@
-what needs to be done?
+## what needs to be done?
 
 - code
   - webpage itself
@@ -7,7 +7,7 @@ what needs to be done?
 - sound
 - writing
 
-Art Assets Needed:
+## Art Assets Needed:
 
 * Bee
 * Beehive BG
