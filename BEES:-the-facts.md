@@ -8,7 +8,7 @@ Open questions about BEES:
 
 "Beekeepers describe the time and energy crunch faced by swarms in a rather grim, three-line rhyme: “A swarm of bees in May is worth a load of hay, a swarm of bees in June is worth a silver spoon, a swarm in July isn’t worth a fly.” (37) :(
 
-TLDR: They better decide early in the summer or they won't be ready for the winter. Nobody knows *exactly* how they decide, but the bees have access to a lot of indicators (weather, population maturity, food reserves) that it's time to search for a new hive.
+**TLDR: They better decide early in the summer or they won't be ready for the winter. Nobody knows *exactly* how they decide, but the bees have access to a lot of indicators (weather, population maturity, food reserves) that it's time to search for a new hive.**
 
 ### How do they know quorum or 20-30 bees?
 
@@ -18,4 +18,4 @@ TLDR: They better decide early in the summer or they won't be ready for the wint
 
 "...**20 to 30 bees present simultaneously at one of the potential nest sites is a quorum**. It should be noted, however, that because scout bees spend much of their time at the swarm cluster, seeing some 25 bees at a prospective nest site at any one time means that the total number of bees making visits to and thereby expressing support for this site is about 50 to 100 bees." (162)
 
-TLDR: Scouts are also in charge of deciding to initiate swarming when conditions are favorable. To do this, the scouts essentially stage a pep rally, hyping up the worker bees to exit the hive. The worker bees and queen leave the hive but remain close while the scouts find a new location for the next few days -- and hopefully not longer than that, as the colony and queen are vulnerable and running on however much food they consumed before leaving the hive. The scouts proceed with their voting system, and when 20-30 scouts find themselves in one location, they return to signal this to the rest of the colony, which follows the scouts back to the selected site. 20-30 bees *is* a quorum, but due to the scouts behavior, actually indicates that 50-100 bees support that particular site.
+**TLDR: Scouts are also in charge of deciding to initiate swarming when conditions are favorable. To do this, the scouts essentially stage a pep rally, hyping up the worker bees to exit the hive. The worker bees and queen leave the hive but remain close while the scouts find a new location for the next few days -- and hopefully not longer than that, as the colony and queen are vulnerable and running on however much food they consumed before leaving the hive. The scouts proceed with their voting system, and when 20-30 scouts find themselves in one location, they return to signal this to the rest of the colony, which follows the scouts back to the selected site. 20-30 bees *is* a quorum, but due to the scouts behavior, actually indicates that 50-100 bees support that particular site.**
