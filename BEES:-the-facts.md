@@ -22,4 +22,8 @@ Open questions about BEES:
 
 ### How does one become a scout?
 
+![](https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/beheco/19/2/10.1093_beheco_arm117/2/m_behecoarm117f01_lw.jpeg?Expires=2147483647&Signature=pFlRKj5zRKEYvgcafKHejFP4v3MmTLkgJ-HEWDLy9EFbVPzoviiBS7Dg7IHSj6B6r-OHYbuTVOoJw9pnrdiAGNa0FJilzX8UK8afMBxOLvpNe6jZMl0njB1L5I~zCR9tz85Acbg2miPGlsaKJzoh3fQYGwOhmf~qXk6WUaBg4Rjn7AqyGB22CzIOYYhwJ11I1lESdah3gh5yw~3js2oa~gtCS7RZdz~aeYmydMKlr1~zN982SNrBF-3NNd4tR4Yhln92mrGPjk6PogyJsCyw0NlhgoYKJMP6n10nQK8hXUfEJnD0h0IBwk83clubxWw3FZ2P2ENyF7taKiHi9PXH-Q__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA)
+
+*Worker bees enjoy a lot of social mobility.*
+
 ### Can scouts remember their previous choice after inspecting a new (less favorable) site?
