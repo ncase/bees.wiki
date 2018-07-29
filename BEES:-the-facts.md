@@ -18,7 +18,7 @@ TLDR: They better decide early in the summer or they won't be ready for the wint
 
 "...**20 to 30 bees present simultaneously at one of the potential nest sites is a quorum**. It should be noted, however, that because scout bees spend much of their time at the swarm cluster, seeing some 25 bees at a prospective nest site at any one time means that the total number of bees making visits to and thereby expressing support for this site is about 50 to 100 bees.
 
-TLDR: Scouts are also in charge of deciding to initiate swarming when conditions are favorable. To do this, the scouts essentially stage a pep rally, hyping up the worker bees to exit the hive. The worker bees and queen leave the hive but remain close while the scouts find a new location for the next few days (and hopefully not longer than that, as the colony and queen are vulnerable and only ) 
+TLDR: Scouts are also in charge of deciding to initiate swarming when conditions are favorable. To do this, the scouts essentially stage a pep rally, hyping up the worker bees to exit the hive. The worker bees and queen leave the hive but remain close while the scouts find a new location for the next few days -- and hopefully not longer than that, as the colony and queen are vulnerable and running on however much food they consumed before leaving the hive. The scouts proceed with their voting system, and when 20-30 scouts find themselves in one location, they return to signal this to the rest of the colony, which follows the scouts back to the selected site.
 
-20-30 bees *is* a quorum, but due to the bees behavior, actually indicates that 50-100 bees support that particular site.
+20-30 bees *is* a quorum, but due to the scouts behavior, actually indicates that 50-100 bees support that particular site.
 
