@@ -9,7 +9,7 @@
 
 ## Art Assets Needed:
 
-* Bee
+* Bee (two frames: wings open, wings closed)
 * Beehive BG
 * Tree(s) // for hive locations
 * Hive
