@@ -1,6 +1,6 @@
 Open questions about BEES:
 
-* When *do* bees decide to move to a new home?
+### When *do* bees decide to move to a new home?**
 
 "Swarming (the process by which a colony migrates to a new hive, among other things) starts early in the summer because each new colony has much to accomplish if it is to survive the following winter. Specifically, each swarm (new colony) must locate a suitable nesting cavity, occupy it, and then build a set of beeswax combs, raise new workers, and store sufficient provisions to last through winter. Getting an early start certainly helps a colony clear these hurdles. Even so, sadly, many new colonies don’t store up enough honey and so starve during their first winter." (37)
 
@@ -10,7 +10,7 @@ Open questions about BEES:
 
 TLDR: They better decide early in the summer or they won't be ready for the winter. Nobody knows *exactly* how they decide, but the bees have access to a lot of indicators (weather, population maturity, food reserves) that it's time to search for a new hive.
 
-* how do they know quorum or 20-30 bees?
+### How do they know quorum or 20-30 bees?
 
 "... scouts started piping (signaling to the hive to move to a new nest) once 20 to 30 or more bees were seen together at one of the nest boxes, usually with about 10 to 15 bees inside and 10 to 15 outside. This suggested that in the decision-making system of honeybee swarms, 20 to 30 bees present simultaneously at one of the potential nest sites is a quorum..." (160)
 
