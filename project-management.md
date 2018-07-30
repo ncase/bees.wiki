@@ -9,11 +9,11 @@
 
 ## Story Assets Needed:
 * [ ]  Rough Draft of 
-  * Intro
-  * Bee Dance
-  * Inside/Outside
-  * The Strength of Conviction
-  * What Can We Learn?
+  * [x] Intro
+  * [x] Bee Dance
+  * [ ] Inside/Outside
+  * [ ] The Strength of Conviction
+  * [ ] What Can We Learn?
 * [ ]  Citations
 * [ ]  Player instructions
 
