@@ -7,19 +7,32 @@
 - sound
 - writing
 
+## Story Assets Needed:
+* [ ]  Rough Draft of 
+  * Intro
+  * Bee Dance
+  * Inside/Outside
+  * The Strength of Conviction
+  * What Can We Learn?
+* [ ]  Citations
+* [ ]  Player instructions
+
 ## Art Assets Needed:
 
-* Bee (two frames: wings open, wings closed)
-* Beehive BG
-* Tree(s) // for hive locations
-* Hive
-* Bee caricatures of us
-* The Sun
-* Outdoors BG // very, very simple grass
+* [x] Bee (two frames: wings open, wings closed)
+* [x] Beehive BG
+* [x] Outdoors BG // very, very simple grass
+* [ ] Tree(s) // for hive locations
+* [ ] Hive
+* [ ] Bee caricatures of us
+* [ ] The Sun
 
 ## Sound Assets Needed:
 
-- Buzz
-- Select
-- Bee launch
-- Triumph 
+* [x] Buzz
+* [x] Select
+* [x] Bee launch
+* [x] Triumph
+* [x] Aww
+* [x] Oops
+* [ ] Ambient/Music?
