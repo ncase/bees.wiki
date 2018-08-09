@@ -7,6 +7,8 @@
 - sound
 - writing
 
+More info here: [https://github.com/ncase/bees/projects/1](https://github.com/ncase/bees/projects/1)
+
 ## Story Assets Needed:
 * [ ]  Rough Draft of 
   * [x] Intro
